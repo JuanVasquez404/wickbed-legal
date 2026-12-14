@@ -1,6 +1,6 @@
 # Política de privacidad — Wickbed
 
-Última actualización: 11 de diciembre de 2026 · [English version](privacy-en.md)
+Última actualización: 14 de diciembre de 2026 · [English version](privacy-en.md)
 
 ## 1. Quién es el responsable
 XaionGLogic («nosotros») es el responsable del tratamiento de los datos de la aplicación *Wickbed* (identificador `com.xaionglogic.wickbed`).
@@ -22,6 +22,8 @@ Contacto para cualquier asunto de privacidad: jdvz5555@gmail.com.
 | Estadísticas anónimas de uso (niveles jugados, duración, rendimiento). **Desactivadas por defecto**; solo si las activas en Ajustes | Equilibrar el juego y detectar errores | Solo en tu dispositivo (no se envían a ningún servidor) | Consentimiento (revocable en Ajustes; al apagarlas se borran) |
 | Datos de compra (identificador de producto y token de compra) | Verificar y entregar lo que compras; evitar fraude | Procesados por Google Play | Ejecución del contrato; interés legítimo (fraude) |
 | Datos de anuncios: identificador de publicidad, dirección IP, tipo de dispositivo, interacción con anuncios | Mostrar anuncios y medir su rendimiento | Google AdMob | Consentimiento (mensaje de consentimiento en el EEE/Reino Unido) |
+| Buzón de mensajes: al abrir el menú la app descarga un archivo público con avisos y regalos (sin enviar ningún dato tuyo). Para pedirlo, el servidor que lo aloja (GitHub Pages) recibe tu dirección IP, como en cualquier visita web. Puedes apagarlo en Ajustes («Buscar mensajes nuevos»). | Mostrarte avisos y premios | GitHub Pages (GitHub, Inc.); el archivo se guarda en tu dispositivo | Interés legítimo |
+| Google Play Juegos (opcional, solo si pulsas «Conectar con Google Play Juegos» en Ajustes): Google te identifica como jugador y la app le envía tus marcas del ranking, tus logros y una copia de tu progreso para guardarla en la nube | Ranking mundial, logros y guardado en la nube | Google Play Juegos (Google). Sin tu aceptación no se activa | Consentimiento (puedes dejar de usarlo con «Desvincular» en Ajustes y gestionar o borrar tus datos desde Google Play Juegos) |
 | Informes de fallos y diagnósticos que Google recoge si tienes activado el envío de datos de uso y diagnóstico en Android | Corregir errores | Google | Interés legítimo |
 
 No recogemos: nombre, correo, número de teléfono, ubicación precisa, contactos, fotos, micrófono, cámara ni archivos tuyos.

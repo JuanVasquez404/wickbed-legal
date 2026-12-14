@@ -1,6 +1,6 @@
 # Privacy Policy — Wickbed
 
-Last updated: December 11, 2026 · [Versión en español](index.md)
+Last updated: December 14, 2026 · [Versión en español](index.md)
 
 ## 1. Who is responsible
 XaionGLogic ("we") is the controller of the data processed by the app *Wickbed* (package `com.xaionglogic.wickbed`).
@@ -22,6 +22,8 @@ Privacy contact: jdvz5555@gmail.com.
 | Anonymous usage statistics (levels played, duration, performance). **Off by default**; only if you turn them on in Settings | Balance the game and find bugs | On your device only (not sent to any server) | Consent (withdrawable in Settings; turning them off deletes them) |
 | Purchase data (product id and purchase token) | Verify and deliver what you buy; prevent fraud | Processed by Google Play | Contract; legitimate interest (fraud) |
 | Ad data: advertising ID, IP address, device type, ad interaction | Show ads and measure their performance | Google AdMob | Consent (consent message in the EEA/UK) |
+| Message box: when you open the menu the app downloads a public file with notices and gifts (no data about you is sent). To request it, the server hosting it (GitHub Pages) receives your IP address, as with any web visit. You can turn it off in Settings ("Check for new messages"). | Show you notices and rewards | GitHub Pages (GitHub, Inc.); the file is saved on your device | Legitimate interest |
+| Google Play Games (optional, only if you tap "Connect to Google Play Games" in Settings): Google identifies you as a player and the app sends it your leaderboard scores, your achievements and a copy of your progress to save in the cloud | Global leaderboard, achievements and cloud save | Google Play Games (Google). It stays off without your consent | Consent (you can stop using it with "Unlink" in Settings and manage or delete your data from Google Play Games) |
 | Crash reports and diagnostics that Google collects if usage and diagnostics sharing is on in Android | Fix errors | Google | Legitimate interest |
 
 We do not collect: your name, email, phone number, precise location, contacts, photos, microphone, camera or files.
